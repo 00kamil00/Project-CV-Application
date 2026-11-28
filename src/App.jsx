@@ -5,6 +5,7 @@ import { Contact } from './components/Contact'
 import { Summary } from './components/Summary'
 import { Experience } from './components/Experience'
 import { Education } from './components/Education'
+import { Project } from './components/Project'
 
 function App() {
   const [contactInfo, setContactInfo] = useState({
@@ -32,6 +33,11 @@ function App() {
       endDate: '',
       highlights: ''
     })
+    const [project, setProject] = useState({
+      projectName: '',
+      projectLink: '',
+      description: ''
+    })
 
   return (
     <>
@@ -43,9 +49,10 @@ function App() {
           <Summary summary={summary} setSummary={setSummary} />
           <Experience experience={experience} setExperience={setExperience} />
           <Education education={education} setEducation={setEducation} />
+          <Project project={project} setProject={setProject} />
         </section>
         <section className='right-column'>
-          <CVPreview contactInfo={contactInfo} summary={summary} experience={experience} education={education} />
+          <CVPreview contactInfo={contactInfo} summary={summary} experience={experience} education={education} project={project} />
         </section>
       </main>
       <footer></footer>
