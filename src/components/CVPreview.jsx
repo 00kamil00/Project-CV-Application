@@ -1,4 +1,4 @@
-function CVPreview({ contactInfo, summary, experience }) {
+function CVPreview({ contactInfo, summary, experience, education }) {
     return (
         <>
             <h2>Live Preview</h2>
@@ -14,6 +14,12 @@ function CVPreview({ contactInfo, summary, experience }) {
                 <p>{experience.endDate}</p>
                 <p>{experience.company} | {experience.location}</p>
                 <p>{experience.highlights}</p>
+                <hr />
+                <p>{education.degree}</p>
+                <p>{education.school} | {education.location}</p>
+                <p>{education.startDate}</p>
+                <p>{education.endDate}</p>
+                <p>{education.highlights}</p>
             </div>
         </>
     )

@@ -4,6 +4,7 @@ import { CVPreview } from './components/CVPreview'
 import { Contact } from './components/Contact'
 import { Summary } from './components/Summary'
 import { Experience } from './components/Experience'
+import { Education } from './components/Education'
 
 function App() {
   const [contactInfo, setContactInfo] = useState({
@@ -23,6 +24,14 @@ function App() {
       endDate: '',
       highlights: ''
     })
+    const [education, setEducation] = useState({
+      degree: '',
+      school: '',
+      location: '',
+      startDate: '',
+      endDate: '',
+      highlights: ''
+    })
 
   return (
     <>
@@ -33,9 +42,10 @@ function App() {
           <Contact contactInfo={contactInfo} setContactInfo={setContactInfo} />
           <Summary summary={summary} setSummary={setSummary} />
           <Experience experience={experience} setExperience={setExperience} />
+          <Education education={education} setEducation={setEducation} />
         </section>
         <section className='right-column'>
-          <CVPreview contactInfo={contactInfo} summary={summary} experience={experience} />
+          <CVPreview contactInfo={contactInfo} summary={summary} experience={experience} education={education} />
         </section>
       </main>
       <footer></footer>

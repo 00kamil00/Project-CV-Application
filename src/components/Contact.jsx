@@ -9,8 +9,8 @@ function Contact({ contactInfo, setContactInfo }) {
             <label htmlFor="email">EMAIL</label>
             <input type="email" id="email" placeholder="e.g. johndoe@gmail.com" value={contactInfo.email} onChange={(event) => setContactInfo({ ...contactInfo, email: event.target.value })}/>
 
-            <label htmlFor="location">LOCATION</label>
-            <input type="text" id="location" placeholder="e.g. City, Country" value={contactInfo.location} onChange={(event) => setContactInfo({ ...contactInfo, location: event.target.value })}/>
+            <label htmlFor="contact-location">LOCATION</label>
+            <input type="text" id="contact-location" placeholder="e.g. City, Country" value={contactInfo.location} onChange={(event) => setContactInfo({ ...contactInfo, location: event.target.value })}/>
 
             <label htmlFor="professionaltitle">PROFESSIONAL TITLE</label>
             <input type="text" id="professionaltitle" placeholder="e.g. Software Engineer" value={contactInfo.professionalTitle} onChange={(event) => setContactInfo({ ...contactInfo, professionalTitle: event.target.value })}/>
