@@ -1,4 +1,21 @@
 main {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    min-height: 100vh;
+    gap: 30px;
+}
+
+.left-column {
+    border: 1px solid black;
+    padding: 20px;
+}
+
+.right-column {
+    border: 1px solid black;
+    padding: 20px;
+}
+
+.form-section {
+    border: 1px solid red;
+    display: grid;
 }

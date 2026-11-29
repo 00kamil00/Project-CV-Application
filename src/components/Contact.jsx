@@ -1,6 +1,6 @@
 function Contact({ contactInfo, setContactInfo }) {
     return (
-        <>
+        <div className="form-section">
             <h2>Contact</h2>
 
             <label htmlFor="fullname">FULL NAME</label>
@@ -20,7 +20,7 @@ function Contact({ contactInfo, setContactInfo }) {
 
             <label htmlFor="website">WEBSITE</label>
             <input type="text" id="website" placeholder="e.g. websitename.com" value={contactInfo.website} onChange={(event) => setContactInfo({ ...contactInfo, website: event.target.value })}/>
-        </>
+        </div>
     )
 }
 

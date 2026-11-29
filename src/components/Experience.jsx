@@ -1,6 +1,6 @@
 function Experience({ experience, setExperience }) {
     return (
-        <>
+        <div className="form-section">
             <h2>Experience</h2>
 
             <label htmlFor="jobtitle">JOB TITLE</label>
@@ -20,7 +20,7 @@ function Experience({ experience, setExperience }) {
 
             <label htmlFor="exp-highlights">HIGHLIGHTS</label>
             <textarea id="highlights" placeholder="Improvised a Feature for effeciency..." value={experience.highlights} onChange={(event) => setExperience({ ...experience, highlights: event.target.value })}></textarea>
-        </>
+        </div>
     )
 }
 

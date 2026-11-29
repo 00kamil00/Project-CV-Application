@@ -1,6 +1,6 @@
 function Project({ project, setProject }) {
     return (
-        <>
+        <div className="form-section">
             <h2>Project</h2>
 
             <label htmlFor="projectName">PROJECT NAME</label>
@@ -11,7 +11,7 @@ function Project({ project, setProject }) {
 
             <label htmlFor="description">DESCRIPTION</label>
             <textarea id="description" placeholder="Developed a React Based Expense Tracker..." value={project.description} onChange={(event) => setProject({ ...project, description: event.target.value })}></textarea>
-        </>
+        </div>
     )
 }
 

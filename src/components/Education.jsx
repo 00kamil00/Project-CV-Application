@@ -1,6 +1,6 @@
 function Education({ education, setEducation }) {
     return (
-        <>
+        <div className="form-section">
             <h2>Education</h2>
 
             <label htmlFor="degree">DEGREE OF PROGRAM</label>
@@ -20,7 +20,7 @@ function Education({ education, setEducation }) {
 
             <label htmlFor="edu-highlights">HIGHLIGHTS</label>
             <textarea id="edu-highlights" placeholder="C.G.P.A.: 9/10, Patricipated in extra curricular activities..." value={education.highlights} onChange={(event) => setEducation({ ...education, highlights: event.target.value })}></textarea>
-        </>
+        </div>
     )
 }
 
