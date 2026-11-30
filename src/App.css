@@ -3,19 +3,53 @@ main {
     grid-template-columns: repeat(2, 1fr);
     min-height: 100vh;
     gap: 30px;
+
+    background-color: #181818;
+    color: white;
 }
 
 .left-column {
-    border: 1px solid black;
     padding: 20px;
 }
 
 .right-column {
-    border: 1px solid black;
     padding: 20px;
 }
 
 .form-section {
-    border: 1px solid red;
     display: grid;
+    margin: 25px 15px;
+    padding: 20px;
+    
+    border: 1px solid #66707A;
+    border-radius: 20px;
+    background-color: #282828;
+}
+
+label {
+    margin: 15px 0px 5px;
+}
+
+input {
+    background-color: #181818;
+    color: white;
+
+    border: 1px solid #66707A;
+    border-radius: 10px;
+
+    padding: 10px;
+}
+
+textarea {
+    background-color: #181818;
+    color: white;
+
+    border: 1px solid #66707A;
+    border-radius: 10px;
+
+    padding: 10px;
+}
+
+h2 {
+    margin-bottom: 15px;
 }
