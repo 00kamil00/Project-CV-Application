@@ -43,8 +43,9 @@ function App() {
 
   return (
     <>
-      <h1>CV Application</h1>
-      <header></header>
+      <header>
+        <h1>CV Application</h1>
+      </header>
       <main>
         <section className='left-column'>
           <Contact contactInfo={contactInfo} setContactInfo={setContactInfo} />

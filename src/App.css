@@ -1,3 +1,17 @@
+header {
+    height: 80px;
+    padding-left: 35px;
+
+    display: flex;
+    align-items: center;
+
+    font-size: 1rem;
+
+    color: white;
+    background-color: #282828;
+    border-bottom: 2px solid #66707A;
+}
+
 main {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
