@@ -88,3 +88,32 @@ textarea {
     flex-direction: column;
     gap: 3px;
 }
+
+
+.preview {
+    background-color: #282828;
+    border: 1px solid #66707A;
+    border-radius: 20px;
+
+    height: 93vh;
+    margin: 25px 15px;
+    padding: 20px;
+
+    position: sticky;
+    top: 30px;
+}
+
+.preview > h2 {
+    color: #eb5e28;
+    font-size: 1rem;
+    margin-left: 10px;
+}
+
+.preview-content {
+    height: 90%;
+    margin: 25px 10px 0px;
+    padding: 30px;
+
+    background-color: white;
+    color: black;
+}
