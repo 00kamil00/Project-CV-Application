@@ -28,6 +28,9 @@ main {
 
 label {
     margin: 15px 0px 5px;
+    color: rgb(205, 205, 205);
+    font-size: 0.8rem;
+    font-weight: bold;
 }
 
 input {
@@ -37,7 +40,7 @@ input {
     border: 1px solid #66707A;
     border-radius: 10px;
 
-    padding: 10px;
+    padding: 12px;
 }
 
 textarea {
@@ -47,9 +50,27 @@ textarea {
     border: 1px solid #66707A;
     border-radius: 10px;
 
-    padding: 10px;
+    padding: 12px;
 }
 
-h2 {
-    margin-bottom: 15px;
+.section-nr {
+    color: #eb5e28;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.section-title {
+    margin: 5px 0px 10px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
 }
