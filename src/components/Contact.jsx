@@ -29,13 +29,12 @@ function Contact({ contactInfo, setContactInfo }) {
                     <label htmlFor="contact-location">LOCATION</label>
                     <input type="text" id="contact-location" placeholder="e.g. City, Country" value={contactInfo.location} onChange={(event) => setContactInfo({ ...contactInfo, location: event.target.value })}/>
                 </div>
-                
+
                 <div className="input-group">
                     <label htmlFor="website">WEBSITE</label>
                     <input type="text" id="website" placeholder="e.g. websitename.com" value={contactInfo.website} onChange={(event) => setContactInfo({ ...contactInfo, website: event.target.value })}/>
                 </div>
             </div>
-
         </div>
     )
 }
