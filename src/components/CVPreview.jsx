@@ -1,12 +1,18 @@
 function CVPreview({ contactInfo, summary, experience, education, project, skills }) {
     return (
         <div className="preview">
-            <h2>Live Preview</h2>
+            <h2 className="preview-title">Live Preview</h2>
             <div className="preview-content">
-                <h1>{contactInfo.fullName || "John Doe"}</h1>
-                <p>{contactInfo.professionalTitle}</p>
-                <p>{contactInfo.email} | {contactInfo.phoneNumber} | {contactInfo.location} | {contactInfo.website}</p>
-                <hr />
+                <h1 className="user-name">{contactInfo.fullName || "Your Name"}</h1>
+                <p className="user-title">{contactInfo.professionalTitle.toUpperCase()}</p>
+                
+                <div className="contact-details">
+                    <span className="contact-item">{contactInfo.email}</span>
+                    <span className="contact-item">{contactInfo.phoneNumber}</span>
+                    <span className="contact-item">{contactInfo.location}</span>
+                    <span className="contact-item web-contact-item">{contactInfo.website}</span>
+                </div>
+                
                 <p>{summary}</p>
                 <hr />
                 <p>{experience.jobTitle}</p>
