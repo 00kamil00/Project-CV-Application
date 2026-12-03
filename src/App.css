@@ -96,6 +96,7 @@ textarea {
     border-radius: 20px;
 
     height: 93vh;
+
     margin: 25px 15px;
     padding: 20px;
 
@@ -116,4 +117,7 @@ textarea {
 
     background-color: white;
     color: black;
+
+    overflow-y: auto;
+    word-break: break-all;
 }
