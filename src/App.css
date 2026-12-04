@@ -145,4 +145,10 @@ textarea {
 .web-contact-item {
     color: #eb5e28;
 }
+
+.summary-item {
+    border-bottom: 1px solid black;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
 /* ==== CVPreview ==== */

@@ -13,8 +13,8 @@ function CVPreview({ contactInfo, summary, experience, education, project, skill
                     <span className="contact-item web-contact-item">{contactInfo.website}</span>
                 </div>
                 
-                <p>{summary}</p>
-                <hr />
+                <p className="summary-item">{summary}</p>
+                
                 <p>{experience.jobTitle}</p>
                 <p>{experience.startDate}</p>
                 <p>{experience.endDate}</p>
