@@ -47,7 +47,7 @@ function CVPreview({ contactInfo, summary, experience, education, project, skill
                 <p className="project-description">{project.description}</p>
 
 
-                <p>{skills}</p>
+                <p className="skills-item">{skills}</p>
             </div>
         </div>
     )
