@@ -3,9 +3,10 @@ function CVPreview({ contactInfo, summary, experience, education, project, skill
         <div className="preview">
             <h2 className="preview-title">Live Preview</h2>
             <div className="preview-content">
+
+
                 <h1 className="user-name">{contactInfo.fullName || "Your Name"}</h1>
                 <p className="user-title">{contactInfo.professionalTitle.toUpperCase()}</p>
-                
                 <div className="contact-details">
                     <span className="contact-item">{contactInfo.email}</span>
                     <span className="contact-item">{contactInfo.phoneNumber}</span>
@@ -13,7 +14,9 @@ function CVPreview({ contactInfo, summary, experience, education, project, skill
                     <span className="contact-item web-contact-item">{contactInfo.website}</span>
                 </div>
                 
+
                 <p className="summary-item">{summary}</p>
+
 
                 <div className="exp-header">
                     <p className="exp-title">{experience.jobTitle}</p>
@@ -25,12 +28,18 @@ function CVPreview({ contactInfo, summary, experience, education, project, skill
                 </div>
                 <p className="exp-highlights">{experience.highlights}</p>
     
-                <p>{education.degree}</p>
-                <p>{education.school} | {education.location}</p>
-                <p>{education.startDate}</p>
-                <p>{education.endDate}</p>
-                <p>{education.highlights}</p>
-                <hr />
+
+                <div className="edu-header">
+                    <p className="edu-title">{education.degree}</p>
+                    <p className="edu-dates">{education.startDate} - {education.endDate}</p>
+                </div>
+                <div className="edu-details">
+                    <span className="edu-school">{education.school}</span>
+                    <span className="edu-location">{education.location}</span>
+                </div>
+                <p className="edu-highlights">{education.highlights}</p>
+
+
                 <p>{project.projectName}</p>
                 <p>{project.projectLink}</p>
                 <p>{project.description}</p>

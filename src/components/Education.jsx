@@ -16,11 +16,6 @@ function Education({ education, setEducation }) {
                 </div>
 
                 <div className="input-group">
-                    <label htmlFor="edu-location">LOCATION</label>
-                    <input type="text" id="edu-location" placeholder="Cracow, Poland" value={education.location} onChange={(event) => setEducation({ ...education, location: event.target.value })} />
-                </div>
-
-                <div className="input-group">
                     <label htmlFor="edu-startdate">START DATE</label>
                     <input type="text" id="edu-startdate" placeholder="2025" value={education.startDate} onChange={(event) => setEducation({ ...education, startDate: event.target.value })} />
                 </div>
@@ -28,6 +23,11 @@ function Education({ education, setEducation }) {
                 <div className="input-group">
                     <label htmlFor="edu-enddate">END DATE</label>
                     <input type="text" id="edu-enddate" placeholder="Till Now" value={education.endDate} onChange={(event) => setEducation({ ...education, endDate: event.target.value })} />
+                </div>
+
+                <div className="input-group">
+                    <label htmlFor="edu-location">LOCATION</label>
+                    <input type="text" id="edu-location" placeholder="Cracow, Poland" value={education.location} onChange={(event) => setEducation({ ...education, location: event.target.value })} />
                 </div>
 
                 <div className="input-group">

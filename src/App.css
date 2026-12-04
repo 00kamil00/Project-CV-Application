@@ -152,28 +152,33 @@ textarea {
     margin-bottom: 20px;
 }
 
-.exp-header {
+.exp-header,
+.edu-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
-.exp-title {
+.exp-title,
+.edu-title {
     font-size: 1.1rem;
     font-weight: bold;
 }
 
-.exp-dates {
+.exp-dates,
+.edu-dates {
     font-size: 0.8rem;
 }
 
-.exp-details {
+.exp-details,
+.edu-details {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
 }
 
-.exp-highlights {
+.exp-highlights,
+.edu-highlights {
     border-bottom: 1px solid black;
     padding-bottom: 12px;
     margin-bottom: 20px;
