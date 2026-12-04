@@ -14,13 +14,17 @@ function CVPreview({ contactInfo, summary, experience, education, project, skill
                 </div>
                 
                 <p className="summary-item">{summary}</p>
-                
-                <p>{experience.jobTitle}</p>
-                <p>{experience.startDate}</p>
-                <p>{experience.endDate}</p>
-                <p>{experience.company} | {experience.location}</p>
-                <p>{experience.highlights}</p>
-                <hr />
+
+                <div className="exp-header">
+                    <p className="exp-title">{experience.jobTitle}</p>
+                    <p className="exp-dates">{experience.startDate} - {experience.endDate}</p>
+                </div>
+                <div className="exp-details">
+                    <span className="exp-item">{experience.company}</span>
+                    <span className="exp-item">{experience.location}</span>
+                </div>
+                <p className="exp-highlights">{experience.highlights}</p>
+    
                 <p>{education.degree}</p>
                 <p>{education.school} | {education.location}</p>
                 <p>{education.startDate}</p>
