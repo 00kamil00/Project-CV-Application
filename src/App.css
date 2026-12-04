@@ -153,14 +153,17 @@ textarea {
 }
 
 .exp-header,
-.edu-header {
+.edu-header,
+.project-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-bottom: 5px;
 }
 
 .exp-title,
-.edu-title {
+.edu-title,
+.project-title {
     font-size: 1.1rem;
     font-weight: bold;
 }
@@ -175,10 +178,12 @@ textarea {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
+    margin-bottom: 3px;
 }
 
 .exp-highlights,
-.edu-highlights {
+.edu-highlights,
+.project-description {
     border-bottom: 1px solid black;
     padding-bottom: 12px;
     margin-bottom: 20px;

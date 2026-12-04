@@ -40,10 +40,13 @@ function CVPreview({ contactInfo, summary, experience, education, project, skill
                 <p className="edu-highlights">{education.highlights}</p>
 
 
-                <p>{project.projectName}</p>
-                <p>{project.projectLink}</p>
-                <p>{project.description}</p>
-                <hr />
+                <div className="project-header">
+                    <p className="project-title">{project.projectName}</p>
+                    <p className="project-link">{project.projectLink}</p>
+                </div>
+                <p className="project-description">{project.description}</p>
+
+
                 <p>{skills}</p>
             </div>
         </div>
