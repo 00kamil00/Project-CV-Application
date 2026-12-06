@@ -1,9 +1,12 @@
 function CVPreview({ contactInfo, summary, experience, education, project, skills }) {
     return (
         <div className="preview">
-            <h2 className="preview-title">Live Preview</h2>
+            <div className="preview-header">
+                <h2 className="preview-title">Live Preview</h2>
+                <button className="pdf-btn" onClick={() => window.print()}>Save as PDF</button>
+            </div>
+            
             <div className="preview-content">
-
 
                 <h1 className="user-name">{contactInfo.fullName || "Your Name"}</h1>
                 <p className="user-title">{contactInfo.professionalTitle.toUpperCase()}</p>

@@ -43,7 +43,7 @@ function App() {
 
   return (
     <>
-      <header>
+      <header className='page-header'>
         <h1>CV Application</h1>
       </header>
       <main>
