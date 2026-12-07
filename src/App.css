@@ -215,6 +215,31 @@ textarea {
 /* ==== CVPreview ==== */
 
 
+
+.section-btns {
+    display: flex;
+    justify-content: flex-end;
+
+    margin-top: 20px;
+}
+
+.save-btn {
+    padding: 8px;
+    width: 90px;
+    
+    font-size: 0.9rem;
+    font-weight: bold;
+    text-align: center;
+
+    border: 2px solid #eb5e28;
+    border-radius: 12px;
+    
+    color: white;
+    background-color: #181818;
+}
+
+
+
 @media print {
     @page {
         size: A4;

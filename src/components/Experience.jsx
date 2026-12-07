@@ -35,6 +35,10 @@ function Experience({ experience, setExperience }) {
                     <textarea id="highlights" placeholder="Improvised a Feature for effeciency..." value={experience.highlights} onChange={(event) => setExperience({ ...experience, highlights: event.target.value })}></textarea>
                 </div>
             </div>
+
+            <div className="section-btns">
+                <button className="save-btn">Save</button>
+            </div>
         </div>
     )
 }
