@@ -26,6 +26,7 @@ function App() {
       endDate: '',
       highlights: ''
     })
+    const [savedExperiences, setSavedExperiences] = useState([])
     const [education, setEducation] = useState({
       degree: '',
       school: '',
