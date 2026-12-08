@@ -17,7 +17,9 @@ function App() {
         phoneNumber: '',
         website: ''
     })
+
     const [summary, setSummary] = useState("")
+
     const [experience, setExperience] = useState({
       jobTitle: '',
       company: '',
@@ -27,6 +29,19 @@ function App() {
       highlights: ''
     })
     const [savedExperiences, setSavedExperiences] = useState([])
+    
+    const handleSaveExperience = () => {
+      setSavedExperiences([...savedExperiences, experience])
+      setExperience({
+        jobTitle: '',
+        company: '',
+        location: '',
+        startDate: '',
+        endDate: '',
+        highlights: ''
+      })
+    }
+
     const [education, setEducation] = useState({
       degree: '',
       school: '',
@@ -35,11 +50,13 @@ function App() {
       endDate: '',
       highlights: ''
     })
+    
     const [project, setProject] = useState({
       projectName: '',
       projectLink: '',
       description: ''
     })
+
     const [skills, setSkills] = useState("")
 
   return (
@@ -51,7 +68,7 @@ function App() {
         <section className='left-column'>
           <Contact contactInfo={contactInfo} setContactInfo={setContactInfo} />
           <Summary summary={summary} setSummary={setSummary} />
-          <Experience experience={experience} setExperience={setExperience} />
+          <Experience experience={experience} setExperience={setExperience} onSave={handleSaveExperience}/>
           <Education education={education} setEducation={setEducation} />
           <Project project={project} setProject={setProject} />
           <Skills skills={skills} setSkills={setSkills} />

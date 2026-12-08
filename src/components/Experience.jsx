@@ -1,4 +1,4 @@
-function Experience({ experience, setExperience }) {
+function Experience({ experience, setExperience, onSave }) {
     return (
         <div className="form-section">
             <p className="section-nr">03</p>
@@ -37,7 +37,7 @@ function Experience({ experience, setExperience }) {
             </div>
 
             <div className="section-btns">
-                <button className="save-btn">Save</button>
+                <button className="save-btn" onClick={onSave}>Save</button>
             </div>
         </div>
     )
