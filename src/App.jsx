@@ -74,7 +74,7 @@ function App() {
           <Skills skills={skills} setSkills={setSkills} />
         </section>
         <section className='right-column'>
-          <CVPreview contactInfo={contactInfo} summary={summary} experience={experience} education={education} project={project} skills={skills} />
+          <CVPreview contactInfo={contactInfo} summary={summary} experience={experience} savedExperiences={savedExperiences} education={education} project={project} skills={skills} />
         </section>
       </main>
       <footer></footer>

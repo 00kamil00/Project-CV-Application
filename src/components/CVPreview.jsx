@@ -1,4 +1,4 @@
-function CVPreview({ contactInfo, summary, experience, education, project, skills }) {
+function CVPreview({ contactInfo, summary, experience, savedExperiences, education, project, skills }) {
     return (
         <div className="preview">
             <div className="preview-header">
@@ -20,6 +20,26 @@ function CVPreview({ contactInfo, summary, experience, education, project, skill
 
                 {summary && <p className="summary-item">{summary}</p>}
 
+
+                {savedExperiences.map((exp, index) => (
+                    <div key={index} className="saved-experience-entry">
+                        <div className="exp-header">
+                            <p className="exp-title">{exp.jobTitle}</p>
+                            {(exp.startDate || exp.endDate) && (
+                                <p className="exp-dates">
+                                    {exp.startDate && <span>{exp.startDate}</span>}
+                                    {(exp.startDate && exp.endDate) && " - "}
+                                    {exp.endDate && <span>{exp.endDate}</span>}
+                                </p>
+                            )}
+                        </div>
+                        <div className="exp-details">
+                            <span className="exp-item">{exp.company}</span>
+                            <span className="exp-item">{exp.location}</span>
+                        </div>
+                        {exp.highlights && <p className="exp-highlights">{exp.highlights}</p>}
+                    </div>
+                ))}
 
                 <div className="exp-header">
                     <p className="exp-title">{experience.jobTitle}</p>
