@@ -1,6 +1,6 @@
 # CV Application
 
-> **Status:** 🚧 Work in Progress (UI & Functionality Phase)
+> **Status:** 🚧 Work in Progress (Multi-Entry & Interactivity Phase)
 
 This project is part of [The Odin Project](https://www.theodinproject.com/) curriculum (React Course). The goal is to build an interactive CV/résumé generator application using React, focusing on component structure, state management, and props handling.
 
@@ -10,13 +10,17 @@ This project is part of [The Odin Project](https://www.theodinproject.com/) curr
 
 - [x] **Project Setup:** Initialize the React application structure.
 - [x] **General Information Section:**
-  - Form inputs for name, email, and phone number.
+  - Form inputs for name, professional title, email, phone number, location, and website.
 - [x] **Educational Experience Section:**
-  - Form inputs for school name, title of study, and study dates.
+  - Form inputs for school name, degree, study dates, and highlights.
 - [x] **Practical Experience Section:**
   - Form inputs for company name, position title, main responsibilities, and employment dates.
-- [ ] **Form Interactivity:**
-  - Implement dynamic Submit/Edit toggling to switch between display and edit modes without losing data.
+- [x] **Live Preview & PDF Export:**
+  - Real-time document rendering alongside form inputs and print-ready PDF export.
+- [ ] **Multi-Entry & Form Interactivity:**
+  - [x] Support saving multiple entries in the Experience section while keeping live preview active.
+  - [ ] Extend multi-entry support to Education and Projects sections.
+  - [ ] Implement edit/delete management for saved entries.
 - [x] **Styling & Structure:**
   - Modular component hierarchy in `src/components/`.
   - Scoped styling in `src/styles/`.
@@ -27,6 +31,6 @@ This project is part of [The Odin Project](https://www.theodinproject.com/) curr
 
 ## 🛠️ Built With
 
-* [React](https://react.dev/)
-* HTML5 / CSS3
-* JavaScript (ES6+)
+- [React](https://react.dev/)
+- HTML5 / CSS3
+- JavaScript (ES6+)
