@@ -1,4 +1,4 @@
-function Project({ project, setProject }) {
+function Project({ project, setProject, onSave }) {
     return (
         <div className="form-section">
             <p className="section-nr">05</p>
@@ -19,6 +19,9 @@ function Project({ project, setProject }) {
                     <label htmlFor="description">DESCRIPTION</label>
                     <textarea id="description" placeholder="Developed a React Based Expense Tracker..." value={project.description} onChange={(event) => setProject({ ...project, description: event.target.value })}></textarea>
                 </div>
+            </div>
+            <div className="section-btns">
+                <button className="save-btn" onClick={onSave}>Save</button>
             </div>
         </div>
     )

@@ -1,4 +1,4 @@
-function CVPreview({ contactInfo, summary, experience, savedExperiences, education, savedEducations, project, skills }) {
+function CVPreview({ contactInfo, summary, experience, savedExperiences, education, savedEducations, project, savedProjects, skills }) {
     return (
         <div className="preview">
             <div className="preview-header">
@@ -96,6 +96,15 @@ function CVPreview({ contactInfo, summary, experience, savedExperiences, educati
                 {education.highlights && <p className="edu-highlights">{education.highlights}</p>}
 
 
+                {savedProjects.map((proj, index) => (
+                    <div key={index} className="saved-projects-entry">
+                        <div className="project-header">
+                            <p className="project-title">{proj.projectName}</p>
+                            {proj.projectLink &&<p className="project-link">{proj.projectLink}</p>}
+                        </div>
+                        {proj.description && <p className="project-description">{proj.description}</p>}
+                    </div>
+                ))}
                 <div className="project-header">
                     <p className="project-title">{project.projectName}</p>
                     {project.projectLink &&<p className="project-link">{project.projectLink}</p>}

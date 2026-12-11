@@ -67,6 +67,15 @@ function App() {
       projectLink: '',
       description: ''
     })
+    const [savedProjects, setSavedProjects] = useState([])
+    const handleSaveProjects= () => {
+      setSavedProjects([...savedProjects, project])
+      setProject({
+        projectName: '',
+        projectLink: '',
+        description: ''
+      })
+    }
 
     const [skills, setSkills] = useState("")
 
@@ -81,11 +90,11 @@ function App() {
           <Summary summary={summary} setSummary={setSummary} />
           <Experience experience={experience} setExperience={setExperience} onSave={handleSaveExperience}/>
           <Education education={education} setEducation={setEducation} onSave={handleSaveEducation} />
-          <Project project={project} setProject={setProject} />
+          <Project project={project} setProject={setProject} onSave={handleSaveProjects} />
           <Skills skills={skills} setSkills={setSkills} />
         </section>
         <section className='right-column'>
-          <CVPreview contactInfo={contactInfo} summary={summary} experience={experience} savedExperiences={savedExperiences} education={education} savedEducations={savedEducations} project={project} skills={skills} />
+          <CVPreview contactInfo={contactInfo} summary={summary} experience={experience} savedExperiences={savedExperiences} savedProjects={savedProjects} education={education} savedEducations={savedEducations} project={project} skills={skills} />
         </section>
       </main>
       <footer></footer>
