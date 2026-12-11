@@ -1,4 +1,4 @@
-function Education({ education, setEducation }) {
+function Education({ education, setEducation, onSave }) {
     return (
         <div className="form-section">
             <p className="section-nr">04</p>
@@ -34,6 +34,10 @@ function Education({ education, setEducation }) {
                     <label htmlFor="edu-highlights">HIGHLIGHTS</label>
                     <textarea id="edu-highlights" placeholder="C.G.P.A.: 9/10, Patricipated in extra curricular activities..." value={education.highlights} onChange={(event) => setEducation({ ...education, highlights: event.target.value })}></textarea>
                 </div>
+            </div>
+
+            <div className="section-btns">
+                <button className="save-btn" onClick={onSave}>Save</button>
             </div>
         </div>
     )
