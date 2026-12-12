@@ -30,6 +30,7 @@ function App() {
     })
     const [savedExperiences, setSavedExperiences] = useState([])
     const handleSaveExperience = () => {
+      if (Object.values(experience).every(val => val.trim() === "")) return
       setSavedExperiences([...savedExperiences, experience])
       setExperience({
         jobTitle: '',
@@ -56,6 +57,7 @@ function App() {
     })
     const [savedEducations, setSavedEducations] = useState([])
     const handleSaveEducation = () => {
+      if (Object.values(education).every(val => val.trim() === "")) return
       setSavedEducations([...savedEducations, education])
       setEducation({
         degree: '',
@@ -79,6 +81,7 @@ function App() {
     })
     const [savedProjects, setSavedProjects] = useState([])
     const handleSaveProjects= () => {
+      if (Object.values(project).every(val => val.trim() === "")) return
       setSavedProjects([...savedProjects, project])
       setProject({
         projectName: '',
