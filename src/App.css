@@ -23,6 +23,20 @@ main {
     color: white;
 }
 
+.save-btn:hover,
+.edit-btn:hover,
+.pdf-btn:hover {
+    transform: scale(1.04);
+}
+
+.save-btn:active,
+.edit-btn:active,
+.pdf-btn:active {
+    transform: scale(0.98);
+    color: rgb(198, 198, 198);
+    background-color: #282828;
+}
+
 .left-column {
     padding: 20px;
 }
@@ -132,6 +146,8 @@ textarea {
     
     color: white;
     background-color: #181818;
+
+    transition: transform 0.12s ease, background-color 0.15s ease, color 0.15s ease;
 }
 
 .preview-content {
@@ -236,6 +252,8 @@ textarea {
     
     color: white;
     background-color: #181818;
+
+    transition: transform 0.12s ease, background-color 0.15s ease, color 0.15s ease;
 }
 
 .edit-btn {
@@ -252,6 +270,8 @@ textarea {
     
     color: white;
     background-color: #181818;
+
+    transition: transform 0.12s ease, background-color 0.15s ease, color 0.15s ease;
 }
 
 
