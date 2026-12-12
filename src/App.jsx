@@ -86,6 +86,11 @@ function App() {
         description: ''
       })
     }
+    const handleEditProject = (indexToEdit) => {
+      const projectToEdit = savedProjects[indexToEdit]
+      setProject(projectToEdit)
+      setSavedProjects(savedProjects.filter((_, index) => index !== indexToEdit))
+    }
 
     const [skills, setSkills] = useState("")
 
@@ -109,7 +114,7 @@ function App() {
             summary={summary} 
             experience={experience} savedExperiences={savedExperiences} onEditExperience={handleEditExperience}
             education={education} savedEducations={savedEducations} onEditEducation={handleEditEducation}
-            project={project} savedProjects={savedProjects} 
+            project={project} savedProjects={savedProjects} onEditProject={handleEditProject} 
             skills={skills} 
           />
         </section>
