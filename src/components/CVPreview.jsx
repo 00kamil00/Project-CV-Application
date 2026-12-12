@@ -1,4 +1,4 @@
-function CVPreview({ contactInfo, summary, experience, savedExperiences, onEditExperience, education, savedEducations, project, savedProjects, skills }) {
+function CVPreview({ contactInfo, summary, experience, savedExperiences, onEditExperience, education, savedEducations, onEditEducation, project, savedProjects, skills }) {
     return (
         <div className="preview">
             <div className="preview-header">
@@ -78,7 +78,10 @@ function CVPreview({ contactInfo, summary, experience, savedExperiences, onEditE
                             <span className="edu-school">{edu.school}</span>
                             <span className="edu-location">{edu.location}</span>
                         </div>
-                        {edu.highlights && <p className="edu-highlights">{edu.highlights}</p>}
+                        <div className="edu-highlights">
+                            {edu.highlights && <p>{edu.highlights}</p>}
+                            <button className="edit-btn" onClick={() => onEditEducation(index)}>Edit</button>
+                        </div>
                     </div>
                 ))}
 
