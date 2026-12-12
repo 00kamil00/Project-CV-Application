@@ -238,6 +238,22 @@ textarea {
     background-color: #181818;
 }
 
+.edit-btn {
+    padding: 8px;
+    margin-top: 10px;
+    width: auto;
+    
+    font-size: 0.7rem;
+    font-weight: bold;
+    text-align: center;
+
+    border: 2px solid #eb5e28;
+    border-radius: 12px;
+    
+    color: white;
+    background-color: #181818;
+}
+
 
 
 @media print {
@@ -250,7 +266,8 @@ textarea {
     .preview-header,
     .page-header,
     footer,
-    .pdf-btn {
+    .pdf-btn,
+    .edit-btn {
         display: none !important;
     }
 

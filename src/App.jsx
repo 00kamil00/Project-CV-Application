@@ -40,6 +40,11 @@ function App() {
         highlights: ''
       })
     }
+    const handleEditExperience = (indexToEdit) => {
+      const expToEdit = savedExperiences[indexToEdit]
+      setExperience(expToEdit)
+      setSavedExperiences(savedExperiences.filter((_, index) => index !== indexToEdit))
+    }
 
     const [education, setEducation] = useState({
       degree: '',
@@ -94,7 +99,14 @@ function App() {
           <Skills skills={skills} setSkills={setSkills} />
         </section>
         <section className='right-column'>
-          <CVPreview contactInfo={contactInfo} summary={summary} experience={experience} savedExperiences={savedExperiences} savedProjects={savedProjects} education={education} savedEducations={savedEducations} project={project} skills={skills} />
+          <CVPreview 
+            contactInfo={contactInfo} 
+            summary={summary} 
+            experience={experience} savedExperiences={savedExperiences} onEditExperience={handleEditExperience}
+            project={project} savedProjects={savedProjects} 
+            education={education} savedEducations={savedEducations} 
+            skills={skills} 
+          />
         </section>
       </main>
       <footer></footer>
